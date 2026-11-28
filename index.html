@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAST METRO</title>
+<meta name="description" content="LAST METRO: a VR anomaly game on a metro platform at last-train time.">
+<style>
+	:root { --night: #0e1421; --ink: #f6f4ee; --dim: #b8b6b0; --line: #e8b22e; }
+	* { box-sizing: border-box; }
+	body { margin: 0; background: var(--night); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans SC", "Noto Sans JP", sans-serif; line-height: 1.7; }
+	main { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; }
+	img { display: block; width: 100%; height: auto; border-radius: 6px; }
+	h1 { font-size: clamp(2.4rem, 8vw, 4.2rem); letter-spacing: .12em; margin: 32px 0 0; line-height: 1.1; }
+	.bar { height: 5px; width: min(100%, 520px); background: var(--line); margin: 12px 0 8px; }
+	.names { color: var(--dim); letter-spacing: .08em; margin: 0 0 24px; }
+	h2 { font-size: 1.15rem; border-left: 4px solid var(--line); padding-left: 10px; margin: 40px 0 8px; }
+	ul { padding-left: 1.2em; }
+	.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 32px; }
+	footer { margin-top: 48px; color: var(--dim); font-size: .9rem; }
+	a { color: var(--line); }
+</style>
+</head>
+<body>
+<main>
+	<img src="key.jpg" alt="LAST METRO: a train car bathed in red light">
+	<h1>LAST METRO</h1>
+	<div class="bar"></div>
+	<p class="names">末班地铁 · 終電 · VR</p>
+
+	<section lang="en">
+		<h2>English</h2>
+		<p>It's late at night, the time of the last train. You're standing on the platform of Station 0 on the Yomi Line. A train pulls in, the doors open, a few passengers wait. Everything looks normal. Does it, though?</p>
+		<ul>
+			<li>No anomaly: board the train and take a seat.</li>
+			<li>Anomaly on the train: don't board. Take the Transfer passage.</li>
+			<li>Anomaly on the platform: leave by the Connecting Passage stairs.</li>
+		</ul>
+		<p>The number in the station name is how many times in a row you've been right. Only at Station 10 does the real exit appear.</p>
+	</section>
+
+	<section lang="ja">
+		<h2>日本語</h2>
+		<p>深夜、終電の時刻。「夜見線」零番町のホームに立つあなた。列車が入ってきてドアが開き、何人かの乗客が待っている――すべていつも通りに見える。本当に？</p>
+		<ul>
+			<li>異変なし：乗車して、座席に座る。</li>
+			<li>列車に異変：乗らずに「乗換」通路へ。</li>
+			<li>ホームに異変：「連絡通路」の階段から出る。</li>
+		</ul>
+		<p>駅名の数字は、続けて正解した回数。十番町まで行けば、本当の出口が現れます。</p>
+	</section>
+
+	<section lang="zh-Hans">
+		<h2>中文</h2>
+		<p>深夜，末班车时间。你站在「夜見線」零番町的站台上，列车进站，车门打开，几个乘客在等车——一切看起来都很正常。真的正常吗？</p>
+		<ul>
+			<li>一切正常：上车，找座位坐下。</li>
+			<li>列车上有异常：不要上车，走「乗換」通道。</li>
+			<li>站台上有异常：走「連絡通路」的楼梯离开。</li>
+		</ul>
+		<p>站名上的数字就是你连续答对的次数。到了十番町，才会出现真正的出口。</p>
+	</section>
+
+	<div class="shots">
+		<img src="shot1.jpg" alt="The platform at Station 0">
+		<img src="shot2.jpg" alt="A train car bathed in red light">
+		<img src="shot3.jpg" alt="A man on the tunnel walkway">
+		<img src="shot4.jpg" alt="Inside the train">
+	</div>
+
+	<footer>
+		<p><a href="privacy.html">Privacy Policy / プライバシーポリシー / 隐私政策</a></p>
+		<p>Contact: <a href="mailto:liuyu282207134@gmail.com">liuyu282207134@gmail.com</a></p>
+		<p>LAST METRO uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.</p>
+	</footer>
+</main>
+</body>
+</html>
